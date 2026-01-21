@@ -8,27 +8,27 @@
 - No setup required
 
 ### 2. Test the Shopping Cart
-```
+\`\`\`
 1. Homepage → Click "View Details" on any service
 2. Modal opens → Click "Add to Cart"
 3. Cart icon shows count badge
 4. Refresh page → Items still in cart (localStorage)
-```
+\`\`\`
 
 ### 3. Test Checkout
-```
+\`\`\`
 1. Cart icon → "Proceed to Checkout"
 2. Fill form with test data
 3. Click "Complete Arrangement"
 4. See success page with confirmation number
-```
+\`\`\`
 
 ### 4. Test Contact
-```
+\`\`\`
 1. Click "Contact" in header
 2. Fill contact form
 3. Submit → See success message
-```
+\`\`\`
 
 ---
 

@@ -35,10 +35,10 @@ This document details how all critical requirements from the academic project ha
    - Works across browser sessions
 
 ### Code Location
-```
+\`\`\`
 /app/page.tsx          - Main cart state and management
 /components/cart.tsx   - Cart UI component
-```
+\`\`\`
 
 ---
 
@@ -59,7 +59,7 @@ This document details how all critical requirements from the academic project ha
 | Contact | Header | Navigates to /contact page |
 
 ### Navigation Flow
-```
+\`\`\`
 Home (/page.tsx)
 ├── Services Section (with modals)
 │   ├── View Details → Service Modal
@@ -75,7 +75,7 @@ Checkout (/checkout/page.tsx)
 Contact (/contact/page.tsx)
 ├── Contact Form with validation
 └── Email/Phone links
-```
+\`\`\`
 
 ---
 
@@ -127,12 +127,12 @@ Contact (/contact/page.tsx)
 ## ✅ 4. CONTACT INFORMATION
 
 ### Business Details
-```
+\`\`\`
 Name: Hassan Mehdi
 Phone: 03162376273
 Email: syedhasan.s3234@gmail.com
 Easypaisa: 03162376273
-```
+\`\`\`
 
 ### Display Locations
 1. **Footer** (`/components/footer.tsx`)
@@ -162,7 +162,7 @@ Easypaisa: 03162376273
 ## ✅ 5. DATA HANDLING
 
 ### Service Data (`/lib/services-data.ts`)
-```typescript
+\`\`\`typescript
 Centralized service definitions:
 - Full Funeral Service: PKR 300,000
 - Direct Cremation: PKR 20,000
@@ -177,10 +177,10 @@ Business info constants:
 - Email
 - Easypaisa number
 - Hours of operation
-```
+\`\`\`
 
 ### Data Flow
-```
+\`\`\`
 Services Data (services-data.ts)
     ↓
 Service Catalog Component
@@ -196,7 +196,7 @@ Cart Component (display)
 Checkout Page (fetch from localStorage)
     ↓
 Form Submission (confirmation)
-```
+\`\`\`
 
 ### Type Safety
 - TypeScript Service interface
@@ -213,7 +213,7 @@ Form Submission (confirmation)
 - **File Organization**: Logical folder structure
 
 ### Key Files
-```
+\`\`\`
 /lib/services-data.ts       - Centralized data
 /app/page.tsx               - Homepage with cart state
 /app/checkout/page.tsx      - Checkout with form
@@ -221,7 +221,7 @@ Form Submission (confirmation)
 /components/header.tsx      - Navigation
 /components/cart.tsx        - Cart logic
 /components/footer.tsx      - Footer with contact
-```
+\`\`\`
 
 ### React Hooks Usage
 - `useState` for component state
@@ -246,7 +246,7 @@ Form Submission (confirmation)
 - **Background**: Cemetery image with dark overlay in hero
 
 ### User Flow
-```
+\`\`\`
 1. User arrives at homepage
    ↓
 2. Sees hero section with compelling copy
@@ -266,7 +266,7 @@ Form Submission (confirmation)
 9. Sees success confirmation
    ↓
 10. Can return home with cleared cart
-```
+\`\`\`
 
 ### Visual Feedback
 - Hover states on buttons

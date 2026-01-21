@@ -133,7 +133,7 @@ This information is displayed in multiple locations throughout the website:
 ### Service Data Location
 All services and pricing are defined in `/lib/services-data.ts`:
 
-```typescript
+\`\`\`typescript
 export const SERVICES: Service[] = [
   {
     id: 1,
@@ -154,7 +154,7 @@ export const BUSINESS_INFO = {
   email: 'syedhasan.s3234@gmail.com',
   hours: {...}
 };
-```
+\`\`\`
 
 ### Components Using This Data
 - `/components/services-catalog.tsx` - Displays all services
@@ -216,32 +216,32 @@ All business information has been:
 ## Contact Cards on Website
 
 ### Footer Contact
-```
+\`\`\`
 Phone: 03162376273
 Email: syedhasan.s3234@gmail.com
 Available 24/7
-```
+\`\`\`
 
 ### Contact Page - Phone Card
-```
+\`\`\`
 📱 Phone
 03162376273
 24/7 Available
-```
+\`\`\`
 
 ### Contact Page - Email Card
-```
+\`\`\`
 📧 Email
 syedhasan.s3234@gmail.com
 Response within 2 hours
-```
+\`\`\`
 
 ### Contact Page - Owner Card
-```
+\`\`\`
 👤 Owner
 Hassan Mehdi
 Easypaisa: 03162376273
-```
+\`\`\`
 
 ---
 

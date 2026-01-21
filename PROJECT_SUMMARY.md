@@ -89,7 +89,7 @@ This is a **fully functional e-commerce website** for a funeral services busines
 - **Persistence**: Browser localStorage API
 
 ### Project Structure
-```
+\`\`\`
 serenity-funeral-home/
 ├── app/
 │   ├── page.tsx              # Homepage with cart state
@@ -114,12 +114,12 @@ serenity-funeral-home/
 ├── BUSINESS_INFO.md          # Business details
 ├── TEST_CHECKLIST.md         # Testing guide
 └── PROJECT_SUMMARY.md        # This file
-```
+\`\`\`
 
 ### Key Features Implementation
 
 #### Shopping Cart
-```typescript
+\`\`\`typescript
 // State in /app/page.tsx
 const [cartItems, setCartItems] = useState<CartItem[]>([]);
 
@@ -132,10 +132,10 @@ useEffect(() => {
 useEffect(() => {
   localStorage.setItem('cartItems', JSON.stringify(cartItems));
 }, [cartItems]);
-```
+\`\`\`
 
 #### Form Validation
-```typescript
+\`\`\`typescript
 // Real-time validation
 const validateForm = () => {
   const newErrors: Record<string, string> = {};
@@ -147,10 +147,10 @@ const validateForm = () => {
   
   return Object.keys(newErrors).length === 0;
 };
-```
+\`\`\`
 
 #### Service Data
-```typescript
+\`\`\`typescript
 // Centralized in /lib/services-data.ts
 export const SERVICES = [
   {
@@ -162,7 +162,7 @@ export const SERVICES = [
   },
   // ... 5 more services
 ];
-```
+\`\`\`
 
 ---
 
@@ -205,7 +205,7 @@ export const SERVICES = [
 
 ## 🎯 USER JOURNEY
 
-```
+\`\`\`
 ┌─────────────────┐
 │  Visit Homepage │
 └────────┬────────┘
@@ -259,7 +259,7 @@ export const SERVICES = [
 │ Summary of services      │
 │ Cart cleared             │
 └──────────────────────────┘
-```
+\`\`\`
 
 ---
 

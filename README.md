@@ -77,7 +77,7 @@ A fully functional funeral services e-commerce platform built with Next.js, Reac
 
 ## Project Structure
 
-```
+\`\`\`
 /app
   /checkout      - Checkout form page with order summary
   /contact       - Contact form and business info
@@ -93,7 +93,7 @@ A fully functional funeral services e-commerce platform built with Next.js, Reac
   service-details-modal.tsx - Service detail modal
 /lib
   services-data.ts - Centralized service and business data
-```
+\`\`\`
 
 ## Key Technologies
 
@@ -137,7 +137,7 @@ All forms include:
 
 ## Running the Project
 
-```bash
+\`\`\`bash
 # Install dependencies
 npm install
 
@@ -145,7 +145,7 @@ npm install
 npm run dev
 
 # Open http://localhost:3000
-```
+\`\`\`
 
 ## Notes for Reviewers
 

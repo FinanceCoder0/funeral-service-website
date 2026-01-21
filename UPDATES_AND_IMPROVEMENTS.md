@@ -9,18 +9,18 @@ The original Serenity Funeral Home e-commerce website had good UI structure but 
 
 ### 1. Real Business Data Integration
 **Before**: Placeholder contact information
-```
+\`\`\`
 Phone: (555) 123-4567
 Email: info@serenityfuneralehome.com
-```
+\`\`\`
 
 **After**: Hassan Mehdi's actual contact information
-```
+\`\`\`
 Owner: Hassan Mehdi
 Phone: 03162376273 (24/7)
 Email: syedhasan.s3234@gmail.com
 Easypaisa: 03162376273
-```
+\`\`\`
 
 **Files Updated**:
 - `/components/footer.tsx` - Clickable links
@@ -29,21 +29,21 @@ Easypaisa: 03162376273
 
 ### 2. Real Pakistani Funeral Service Pricing
 **Before**: Generic services with US pricing in dollars
-```
+\`\`\`
 Traditional Funeral Service: $4,500
 Direct Cremation: $1,200
 Memorial Service: $2,800
-```
+\`\`\`
 
 **After**: Authentic Pakistani services with PKR pricing
-```
+\`\`\`
 Full Funeral Service: PKR 300,000
 Direct Cremation: PKR 20,000
 Shroud (Kafan): PKR 2,500
 Grave Preparation (Scrap): PKR 10,000
 Daily Watering Service: PKR 1,500/month
 Transportation Service: PKR 8,000
-```
+\`\`\`
 
 **Files Updated**:
 - `/lib/services-data.ts` - New SERVICES array with real data
@@ -52,23 +52,23 @@ Transportation Service: PKR 8,000
 
 ### 3. Centralized Service Data
 **Before**: Services hardcoded in component
-```typescript
+\`\`\`typescript
 // In services-catalog.tsx
 const services = [
   {id: 1, name: '...', price: 4500, ...},
   // ... more
 ];
-```
+\`\`\`
 
 **After**: Centralized in constant file
-```typescript
+\`\`\`typescript
 // In /lib/services-data.ts
 export const SERVICES: Service[] = [
   {id: 1, name: 'Full Funeral Service', price: 300000, ...},
   // ... more
 ];
 export const BUSINESS_INFO = {...};
-```
+\`\`\`
 
 **Files Updated**:
 - Created `/lib/services-data.ts`
@@ -76,16 +76,16 @@ export const BUSINESS_INFO = {...};
 
 ### 4. Currency Display Updates
 **Before**: All prices in US dollars with $ symbol
-```
+\`\`\`
 $4,500
 $1,200
-```
+\`\`\`
 
 **After**: All prices in Pakistani Rupees with PKR prefix
-```
+\`\`\`
 PKR 300,000
 PKR 20,000
-```
+\`\`\`
 
 **Files Updated**:
 - `/components/services-catalog.tsx` - Service cards
@@ -95,15 +95,15 @@ PKR 20,000
 
 ### 5. Background Image Integration
 **Before**: Gradient background
-```
+\`\`\`
 bg-gradient-to-b from-secondary to-background
-```
+\`\`\`
 
 **After**: Cemetery image with overlay
-```
+\`\`\`
 background-image: url(/images/image.jpeg)
 + dark overlay for text readability
-```
+\`\`\`
 
 **Files Updated**:
 - `/components/hero.tsx` - Added background image
@@ -116,33 +116,33 @@ background-image: url(/images/image.jpeg)
 
 ### 6. Navigation Improvements
 **Before**: Non-working "About" link
-```
+\`\`\`
 <a href="#about">About</a>
-```
+\`\`\`
 
 **After**: Actual Contact page link
-```
+\`\`\`
 <a href="/contact">Contact</a>
-```
+\`\`\`
 
 **Files Updated**:
 - `/components/header.tsx` - Fixed navigation
 
 ### 7. Contact Information Display
 **Before**: Generic placeholder info
-```
+\`\`\`
 (555) 123-4567
 123 Memorial Drive
 Your City, ST 12345
-```
+\`\`\`
 
 **After**: Hassan Mehdi's actual details
-```
+\`\`\`
 03162376273 (clickable tel: link)
 syedhasan.s3234@gmail.com (clickable mailto: link)
 Owner: Hassan Mehdi
 Easypaisa: 03162376273
-```
+\`\`\`
 
 **Files Updated**:
 - `/app/contact/page.tsx` - All contact cards
@@ -153,7 +153,7 @@ Easypaisa: 03162376273
 ## ✨ New Features Added
 
 ### 1. Centralized Data Constant (`/lib/services-data.ts`)
-```typescript
+\`\`\`typescript
 export interface Service {
   id: number;
   name: string;
@@ -175,7 +175,7 @@ export const BUSINESS_INFO = {
   easypaisa: '03162376273';
   // ... hours, etc
 };
-```
+\`\`\`
 
 ### 2. Functional Links
 - Phone links: `tel:03162376273`
@@ -202,13 +202,13 @@ export const BUSINESS_INFO = {
 ## 🔧 Technical Improvements
 
 ### Type Safety
-```typescript
+\`\`\`typescript
 // Before: any types everywhere
 onAddToCart(service: any)
 
 // After: Proper TypeScript
 onAddToCart(service: (typeof SERVICES)[0])
-```
+\`\`\`
 
 ### Component Organization
 - Maintained modular structure

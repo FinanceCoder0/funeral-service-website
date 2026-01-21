@@ -103,7 +103,7 @@ Contact details appear in **multiple places**:
 ## 💾 Test Data You Can Use
 
 ### For Checkout Form
-```
+\`\`\`
 First Name: Hassan
 Last Name: Mehdi
 Email: syedhasan.s3234@gmail.com
@@ -114,54 +114,54 @@ State: Punjab
 ZIP: 54000
 Deceased Name: John Doe
 Service Date: [Any future date]
-```
+\`\`\`
 
 ### For Contact Form
-```
+\`\`\`
 Name: Hassan Mehdi
 Email: test@example.com
 Phone: 03162376273
 Subject: Service Information
 Message: I would like more details about your funeral services
-```
+\`\`\`
 
 ---
 
 ## 🧪 Quick Test Scenarios
 
 ### Scenario 1: Single Service Purchase
-```
+\`\`\`
 1. Add "Full Funeral Service" (PKR 300,000)
 2. Proceed to checkout
 3. Fill form with test data
 4. Complete - should show PKR 300,000 total
-```
+\`\`\`
 
 ### Scenario 2: Multiple Services
-```
+\`\`\`
 1. Add "Full Funeral Service" (PKR 300,000)
 2. Add "Shroud" (PKR 2,500)
 3. Add "Transportation" (PKR 8,000)
 4. Cart subtotal should be PKR 310,500
 5. Checkout - should show same total
-```
+\`\`\`
 
 ### Scenario 3: Form Validation
-```
+\`\`\`
 1. Go to contact page
 2. Try submitting empty form
 3. See errors appear
 4. Fill in data and submit
 5. See success message
-```
+\`\`\`
 
 ### Scenario 4: Cart Persistence
-```
+\`\`\`
 1. Add 3 services
 2. Note the total (e.g., PKR 100,000)
 3. Refresh the page
 4. Cart still has items with same total ✓
-```
+\`\`\`
 
 ---
 

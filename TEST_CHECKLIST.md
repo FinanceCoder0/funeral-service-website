@@ -236,7 +236,7 @@ Test on different screen sizes:
 Follow this complete workflow to verify everything works end-to-end:
 
 ### Journey 1: Full Funeral Service Purchase
-```
+\`\`\`
 1. [ ] Open homepage
 2. [ ] Click "View Details" on Full Funeral Service
 3. [ ] Verify modal shows PKR 300,000
@@ -265,10 +265,10 @@ Follow this complete workflow to verify everything works end-to-end:
     - Deceased name: John Doe
 13. [ ] Click "Return to Home"
 14. [ ] Verify cart is empty
-```
+\`\`\`
 
 ### Journey 2: Multiple Services Purchase
-```
+\`\`\`
 1. [ ] Add Full Funeral Service (PKR 300,000)
 2. [ ] Add Shroud (PKR 2,500)
 3. [ ] Add Transportation (PKR 8,000)
@@ -278,10 +278,10 @@ Follow this complete workflow to verify everything works end-to-end:
 7. [ ] Verify checkout summary shows all 3 items
 8. [ ] Submit and verify confirmation shows total
 9. [ ] Return home and verify cart is cleared
-```
+\`\`\`
 
 ### Journey 3: Contact Form
-```
+\`\`\`
 1. [ ] Navigate to Contact page
 2. [ ] Try submitting empty form
 3. [ ] Verify error messages appear
@@ -294,7 +294,7 @@ Follow this complete workflow to verify everything works end-to-end:
 5. [ ] Click "Send Message"
 6. [ ] Verify success notification appears
 7. [ ] Verify form clears
-```
+\`\`\`
 
 ---
 
