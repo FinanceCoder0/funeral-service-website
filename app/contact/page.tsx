@@ -66,16 +66,16 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen flex flex-col">
       <Header cartCount={0} onCartClick={() => {}} />
-      <main className="flex-1 py-12 md:py-24">
-        <div className="container max-w-screen-2xl">
-          <div className="space-y-4 mb-12">
-            <h1 className="text-4xl md:text-5xl font-serif text-primary">Get in Touch</h1>
-            <p className="text-lg text-muted-foreground max-w-2xl">
+      <main className="flex-1 py-8 sm:py-12 md:py-24">
+        <div className="container max-w-screen-2xl px-4 sm:px-6">
+          <div className="space-y-3 sm:space-y-4 mb-8 sm:mb-12">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif text-primary">Get in Touch</h1>
+            <p className="text-sm sm:text-base md:text-lg text-muted-foreground max-w-2xl leading-relaxed">
               We're here to help and answer any questions you might have about our services.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8 mb-8 sm:mb-12">
             <Card>
               <CardContent className="pt-6">
                 <div className="flex gap-4">

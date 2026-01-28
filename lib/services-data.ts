@@ -58,7 +58,7 @@ export const SERVICES: Service[] = [
   {
     id: 4,
     name: 'Grave Preparation (Scrap)',
-    price: 10000,
+    price: 24000,
     description: 'Professional grave preparation and setup',
     details:
       'Complete grave preparation service including digging, arrangement, and all necessary setup to ensure proper and respectful burial according to Islamic practices.',
