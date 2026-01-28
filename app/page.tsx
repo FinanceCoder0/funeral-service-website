@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import Header from '@/components/header';
 import Hero from '@/components/hero';
+import ProductCategories from '@/components/product-categories';
 import ServicesCatalog from '@/components/services-catalog';
 import Cart from '@/components/cart';
 import Footer from '@/components/footer';
@@ -52,6 +53,7 @@ export default function Home() {
         />
       )}
       <Hero />
+      <ProductCategories />
       <ServicesCatalog onAddToCart={addToCart} />
       <Footer />
     </div>
