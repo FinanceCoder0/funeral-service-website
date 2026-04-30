@@ -12,16 +12,16 @@ export const SERVICES: Service[] = [
   {
     id: 1,
     name: 'Full Funeral Service',
-    price: 300000,
+    price: 200000,
     description: 'Complete funeral arrangements with all traditional services included',
     details:
-      'Our full funeral service includes ritual preparation, complete viewing, funeral ceremony, graveside service, and all arrangements. Professional staff will handle every aspect of the funeral process with utmost care and respect.',
+      'Our full funeral service includes ritual preparation, funeral ceremony, graveside service, and all arrangements. Professional staff will handle every aspect of the funeral process with utmost care and respect according to Islamic traditions.',
     features: [
       'Ritual preparation and washing',
-      'Viewing and visitation facilities',
       'Funeral ceremony',
       'Graveside service',
-      'Professional pallbearers',
+      'Transportation',
+      'Kafan (Islamic shroud)',
       'Documentation and permits',
     ],
   },
@@ -87,16 +87,17 @@ export const SERVICES: Service[] = [
   {
     id: 6,
     name: 'Transportation Service',
-    price: 8000,
-    description: 'Professional transportation of the deceased',
+    price: 15000,
+    description: 'Professional transportation of the deceased (within 50 km: PKR 15,000 | 100+ km: PKR 25,000)',
     details:
-      'Professional transportation service for the deceased to and from the funeral venue, cemetery, or any other required location. Handled with utmost respect and care.',
+      'Professional transportation service for the deceased to and from the funeral venue, cemetery, or any other required location. We offer two pricing tiers based on distance: PKR 15,000 for transport within 50 km, and PKR 25,000 for distances of 100 km or more. Handled with utmost respect and care.',
     features: [
       'Professional vehicle',
       'Respectful handling',
       'Timely delivery',
       'Professional drivers',
       'Documentation support',
+      'Distance-based pricing available',
     ],
     image: '/images/transportation.jpeg',
   },
