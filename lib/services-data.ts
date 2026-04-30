@@ -87,16 +87,17 @@ export const SERVICES: Service[] = [
   {
     id: 6,
     name: 'Transportation Service',
-    price: 8000,
-    description: 'Professional transportation of the deceased',
+    price: 15000,
+    description: 'Professional transportation of the deceased (within 50 km: PKR 15,000 | 100+ km: PKR 25,000)',
     details:
-      'Professional transportation service for the deceased to and from the funeral venue, cemetery, or any other required location. Handled with utmost respect and care.',
+      'Professional transportation service for the deceased to and from the funeral venue, cemetery, or any other required location. We offer two pricing tiers based on distance: PKR 15,000 for transport within 50 km, and PKR 25,000 for distances of 100 km or more. Handled with utmost respect and care.',
     features: [
       'Professional vehicle',
       'Respectful handling',
       'Timely delivery',
       'Professional drivers',
       'Documentation support',
+      'Distance-based pricing available',
     ],
     image: '/images/transportation.jpeg',
   },
