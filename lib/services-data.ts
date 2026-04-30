@@ -12,16 +12,16 @@ export const SERVICES: Service[] = [
   {
     id: 1,
     name: 'Full Funeral Service',
-    price: 300000,
+    price: 200000,
     description: 'Complete funeral arrangements with all traditional services included',
     details:
-      'Our full funeral service includes ritual preparation, complete viewing, funeral ceremony, graveside service, and all arrangements. Professional staff will handle every aspect of the funeral process with utmost care and respect.',
+      'Our full funeral service includes ritual preparation, funeral ceremony, graveside service, and all arrangements. Professional staff will handle every aspect of the funeral process with utmost care and respect according to Islamic traditions.',
     features: [
       'Ritual preparation and washing',
-      'Viewing and visitation facilities',
       'Funeral ceremony',
       'Graveside service',
-      'Professional pallbearers',
+      'Transportation',
+      'Kafan (Islamic shroud)',
       'Documentation and permits',
     ],
   },

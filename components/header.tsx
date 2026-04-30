@@ -2,6 +2,7 @@
 
 import { Button } from '@/components/ui/button';
 import { ShoppingCart, Menu, X } from 'lucide-react';
+import Image from 'next/image';
 import ThemeToggle from './theme-toggle';
 import { useState } from 'react';
 
@@ -19,7 +20,13 @@ export default function Header({ cartCount, onCartClick }: HeaderProps) {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 max-w-screen-2xl items-center justify-between px-4 sm:px-6">
         <div className="flex items-center gap-2 min-w-0">
-          <div className="w-8 h-8 bg-primary rounded-full flex-shrink-0" />
+          <Image
+            src="/serenity-logo.svg"
+            alt="Serenity Funeral Home Logo"
+            width={32}
+            height={32}
+            className="flex-shrink-0 w-8 h-8"
+          />
           <span className="text-lg sm:text-xl font-semibold text-primary truncate">Serenity</span>
         </div>
 
